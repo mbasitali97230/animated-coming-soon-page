@@ -24,6 +24,8 @@ Perfect for **startups, portfolios, websites under construction, or product laun
 - HTML5
 - CSS3 (Animations & Flexbox)
 - Vanilla JavaScript
+- php
+- sql
 
 ---
 
